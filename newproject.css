@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* heading tic tac toe */
+.heading{
+    text-align: center;
+    font-weight:bold;
+   text-decoration: underline;
+}
+
+body{
+    background-color: #548680;
+    text-align: center;
+}
+
+.container{
+    height:70vh;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height:60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap:2.2vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1.2rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.5);
+    font-size: 8vmin;
+    color: rgb(199, 74, 74);
+    font-weight: 600;
+    background-color: rgb(199, 196, 51);
+}
+.reset{
+ width: 15vmin;
+ height: 5vmin;
+ text-align: center;
+ font-weight: 700;
+ border-radius: 1.2rem;
+ border-color: bisque;
+ background-color: rgb(160, 142, 177);
+ 
+}
+
+.newgame{
+   width: 17vmin;
+ height: 5vmin;
+ text-align: center;
+ font-weight: 700;
+ border-radius: 1.2rem;
+ border-color: bisque;
+ background-color: rgb(160, 142, 177);
+  margin-left:20px ;
+  margin-top: 20px;
+}
+  /* .msgcontainer{
+    margin-top: 30px;
+    height: 10px;
+    width: 20px;
+ } */
+ #msg {
+    font-size:50px;
+    margin-top: 30px;
+    color: rgb(197, 0, 0);
+    
+ }
+
+ .hide{
+  display:none;
+ }

@@ -1,0 +1,216 @@
+*{ margin: 0;
+    font-family: arial;
+    border: border-box;
+    }
+
+    body{
+        background-image: url(jbimage.jpeg);
+        background-size:cover;
+       height: 680px;
+        color: bisque;
+    }
+/* contact area nav1 */
+
+    #div1{
+width: 100%;
+height: 50px;
+border: 0px solid #778383;
+background-color: rgb(215, 226, 226);
+border-radius: 0px;
+display: flex;
+justify-content: space-evenly;
+    }
+    /* contact area  */
+
+    #box1{
+     margin-left: 70%; 
+     margin-top: 16px; 
+     color:rgb(27, 26, 26);
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     font-weight: 550;
+     font-size: 14px;
+     display: flex;
+     justify-content: space-between;
+    }
+   #a1{
+    color:rgb(27, 26, 26);
+    text-decoration: none;
+   }
+    #box2{
+        margin-right: 20px;
+        margin-top: 14px;
+        color:rgb(27, 26, 26); 
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 550;
+        font-size: 14px;
+        text-align: center;
+        display: flex;
+        justify-content: space-between;
+    }
+    #a2{
+        color:rgb(27, 26, 26);
+        text-decoration: none;
+       }
+
+       /* navbar 2 services */
+
+       #div2{
+        width: 100%;
+        height: 50px;
+        border: 0pxsolid black;
+        display: flex;
+        justify-content: space-evenly;
+        background-color: #c0cfc8d2;
+       }
+       #box3{
+margin-left: 500px;
+margin-top: 12px;
+       }
+
+       #box4{
+        margin-top: 12px;
+       }
+
+       #box5{
+        margin-top: 12px;
+       }
+
+       #box6{
+        margin-top: 12px;
+        margin-right: 60px;
+       }
+
+       #a3{
+        text-decoration: none;
+        color: rgb(58, 55, 55);
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-weight: 500;
+        font-size: 18px;
+       }
+       #a4{
+        text-decoration: none;
+        color: rgb(58, 55, 55);
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-weight: 500;
+        font-size: 18px;
+       }
+       #a5{
+        text-decoration: none;
+        color: rgb(58, 55, 55);
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-weight: 500;
+        font-size: 18px;
+       }
+       #a6{
+        text-decoration: none;
+        color: rgb(58, 55, 55);
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-weight: 500;
+        font-size: 18px;
+       }
+
+       /* jbkp name */
+       #jbkp{
+        display: flex;
+       }
+
+       #J{
+height: 35px;
+width: 25px;
+background-color: rgb(165, 138, 138);
+color: rgb(88, 70, 70);
+font-weight: 800;
+font-size: 30px;
+align-items: center;
+margin-top: 13px;
+border-radius: 6px;
+margin-left: 5px;
+       }
+
+       #b{
+margin-top: 25px;
+font-size: 18px;
+margin-left: 0px;
+color: rgb(88, 70, 70);
+font-weight: 600;
+    }
+
+    #k{
+        height: 35px;
+        width: 25px;
+        background-color: rgb(165, 138, 138);
+        color: rgb(88, 70, 70);
+        font-weight: 800;
+        font-size: 30px;
+        align-items: center;
+        margin-top: 13px;
+        border-radius: 6px;
+        margin-left: 9px;
+    }
+
+    #nowledge{
+        margin-top: 25px;
+        font-size: 18px;
+        margin-left: 0px;
+        color: rgb(60, 81, 87);
+        font-weight: 600;
+    }
+
+    #p{
+        height: 35px;
+        width: 25px;
+        background-color: rgb(165, 138, 138);
+        color: rgb(88, 70, 70);
+        font-weight: 800;
+        font-size: 30px;
+        align-items: center;
+        margin-top: 13px;
+        border-radius: 6px;
+        margin-left: 9px;
+    }
+
+    #ark{
+        margin-top: 25px;
+        font-size: 18px;
+        margin-left: 0px;
+        color: rgb(60, 81, 87);
+        font-weight: 600;
+    }
+
+    #f{
+        height: 35px;
+        width: 25px;
+        background-color: rgb(165, 138, 138);
+        color: rgb(88, 70, 70);
+        font-weight: 800;
+        font-size: 30px;
+        align-items: center;
+        margin-top: 13px;
+        border-radius: 6px;
+        margin-left: 9px;
+    }
+
+    #aridabad{
+        margin-top: 25px;
+        font-size: 18px;
+        margin-left: 0px;
+        color: rgb(60, 81, 87);
+        font-weight: 600;
+    }
+
+    #middle{
+        margin: 25%;
+        margin-top: 300px;
+        margin-left: 500px;
+        font-size: 25px;
+        color: rgb(100, 92, 92);
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        background-color: antiquewhite;
+        height: 50px;
+        width: 600px;
+    }
+ 
+#pmiddle{
+    margin-top: 3px;
+    margin-bottom: 10px;
+}

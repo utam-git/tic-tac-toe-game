@@ -1,0 +1,11 @@
+.new{
+    color: red;
+    text-decoration: solid;
+    font-size: large;
+}
+
+.new1{
+height: 50px;
+width: 500px;
+border: 2px solid rgb(12, 12, 12);
+}
